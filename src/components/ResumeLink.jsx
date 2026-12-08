@@ -1,4 +1,6 @@
-export const RESUME_URL = '/_blob/8126a7ab74e76a9373b5fe6ae6263afd';
+// Served from public/resume/. Relative (no leading slash) so it resolves next to
+// index.html in dev, preview and any build folder; the space is URL-encoded.
+export const RESUME_URL = 'resume/Vignesh%20Sundararaj_Resume.pdf';
 
 // résumé: save through the downloads capability, else the link opens the PDF
 let dl = null;
