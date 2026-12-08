@@ -1,7 +1,7 @@
 import './CaseStudies.css';
 import { PROJECTS } from '../data/projects.jsx';
 
-const PHONES = ['mp-home', 'mp-checkin', 'mp-breathe', 'mp-journal'];
+const PHONES = [['mp-home', 'home'], ['mp-checkin', 'check-in'], ['mp-breathe', 'breathing'], ['mp-journal', 'journal']];
 
 function CaseVisual({ project: p }) {
   const mat = { '--mat': p.mat };
@@ -10,9 +10,9 @@ function CaseVisual({ project: p }) {
       <>
         <figure className="shot" style={mat}><img src={p.img} alt="Monopause cover: wordmark, pause symbol and hand-drawn illustrations" /></figure>
         <div className="phones" style={{ ...mat, marginTop: 14 }}>
-          {PHONES.map(n => <img key={n} src={`img/${n}.webp`} alt={`Monopause ${n.slice(3)} screen`} loading="lazy" />)}
+          {PHONES.map(([n, label]) => <img key={n} src={`img/${n}.webp`} alt={`Monopause ${label} screen`} loading="lazy" />)}
         </div>
-        <p className="cap mute caption">Home, check-in and breathing in light; journal in dark. The journal’s Done button waits for the timer.</p>
+        <p className="cap mute caption">Home, check-in and breathing screens in light mode; the journal in dark mode. The journal’s Done button waits for the timer.</p>
       </>
     );
   }
