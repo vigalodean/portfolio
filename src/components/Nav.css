@@ -1,0 +1,6 @@
+.nav{white-space:nowrap;position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:22px;background:var(--mustard);color:#2b211c;padding:9px 12px 9px 20px;border-radius:10px;box-shadow:0 10px 30px -18px rgba(43,33,28,.6);max-width:calc(100vw - 24px)}
+.nav .brand{font:400 21px/1 "Anton",sans-serif;letter-spacing:.02em;text-decoration:none}
+.nav nav{display:flex;gap:16px;white-space:nowrap}
+.nav nav a{text-decoration:none}.nav nav a:hover{text-decoration:underline;text-underline-offset:3px}
+.nav .cv-btn{background:#2b211c;color:#f5eedf;text-decoration:none;padding:7px 12px;border-radius:6px}
+@media(max-width:640px){.nav{gap:12px;padding:8px 8px 8px 14px}.nav nav .hide{display:none}.nav nav{gap:12px}}

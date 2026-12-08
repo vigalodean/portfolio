@@ -1,0 +1,6 @@
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,6vw,90px);padding:clamp(64px,9vw,130px) 0 0}
+.intro h2{font-size:clamp(40px,5.4vw,78px);margin:0}
+.intro p{margin:0 0 1.2em;font-size:clamp(17px,1.35vw,19px);line-height:1.75}
+.intro .sig{margin-top:1.8em;overflow-wrap:anywhere}
+.intro .sig a{text-underline-offset:3px}
+@media(max-width:860px){.intro{grid-template-columns:1fr}}

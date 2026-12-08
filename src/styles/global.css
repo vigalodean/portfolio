@@ -1,0 +1,19 @@
+/* VOICE: warm, composed, a little cinematic — a portfolio presented like a film slate (after NEON on Mobbin, with a Wes Anderson palette)
+   IDEA: a pastel film-distributor site: floating centred nav pill, symmetrical poster hero, A–Z style cards, FAQ list, boxed footer
+   PICTURE: portrait framed in an arch at the centre of a dusty-pink poster; project screens set on pastel mats like stills
+   COLOUR and TYPE: cream #f5eedf, cocoa ink #2b211c, mustard #e3a33b, dusty pink #e8bdb6, burgundy #7c2a35, teal #6fa39c; Anton (poster caps) + Jost (Futura-like)
+   LAYOUT: centred and symmetric where it can be; 1240px max, rounded 14px cards, thin cocoa rules */
+:root{color-scheme:light dark;--mustard:#e3a33b;--pink:#e8bdb6;--wine:#7c2a35;--teal:#6fa39c;--bg:light-dark(#f5eedf,#1d1714);--ink:light-dark(#2b211c,#f1e8d8);--mute:light-dark(#76675c,#b9ab99);--line:light-dark(#d9cdb8,#3a2f29);--card:light-dark(#fbf6ec,#251e1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Jost","Futura","Century Gothic",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.poster{font-family:"Anton","Bebas Neue","Impact",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+.cap{font:500 12.5px/1.4 "Jost",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.tag{display:inline-block;border:1.5px solid currentColor;padding:2px 8px 1px;border-radius:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 max(3.5vw,16px)}
+.mute{color:var(--mute)}
+img{display:block;width:100%;height:auto}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

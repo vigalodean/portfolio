@@ -1,0 +1,10 @@
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px)}
+.faq .lead{font-size:16px;color:var(--mute);margin:0}
+.faq details{border-bottom:1.5px solid var(--line)}
+.faq details:first-child{border-top:1.5px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto auto;gap:16px;align-items:center;padding:18px 0;font-size:19px;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 26px/1 "Jost",sans-serif;width:20px;text-align:center}
+.faq details[open] summary::after{content:"×"}
+.faq details p{margin:0 0 20px;font-size:16px;color:var(--mute);max-width:44em}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}

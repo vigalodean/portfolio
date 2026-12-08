@@ -1,0 +1,14 @@
+.foot{padding:clamp(90px,12vw,170px) 0 28px}
+.boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.1fr);gap:12px}
+.box{border:1.5px solid var(--line);border-radius:14px;padding:20px 22px;min-height:220px;display:flex;flex-direction:column}
+.box h4{margin:0 0 auto;padding-bottom:28px}
+.box ul{list-style:none;margin:0;padding:0}.box li{margin:6px 0;font-size:16px;overflow-wrap:break-word}
+.box a{text-decoration:none}.box a:hover{text-decoration:underline;text-underline-offset:3px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{border:1.5px solid var(--line);border-radius:14px;display:grid;place-items:center;gap:6px;text-decoration:none;min-height:104px;padding:12px;text-align:center;transition:background .2s}
+.tile:hover{background:var(--mustard);border-color:var(--mustard);color:#2b211c}
+.tile svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6}
+.tile.wide{grid-column:1/-1}
+.fine{display:flex;justify-content:space-between;gap:16px;margin-top:22px;color:var(--mute)}
+@media(max-width:900px){.boxes{grid-template-columns:1fr 1fr}.box{min-height:0}}
+@media(max-width:520px){.boxes{grid-template-columns:1fr}}
